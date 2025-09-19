@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Trebuchet MS',sans-serif;
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000,#02554a);
+
+}
+a{
+    text-decoration: none;
+    color: #1affba;
+}
+
+#topo {
+    height: 150px;
+    padding-top: 125px;
+   
+}
+
+#topo {
+    height: 150px;
+    padding-top: 75px;
+}
+img {
+    width: 80px;
+    height: 80px;
+    margin-top: -60px;
+    margin-left: 20rem;
+    margin-right: 20rem;
+    border: 2px solid rgb(44,234,113);
+    border-radius: 50%;
+    
+}
+
+
+
+#topo ul {
+    display: flex;
+    gap: 20px;
+    margin-left: 750px;
+    list-style: none;
+    
+
+}
+.nomejoarez {
+    color: rgb(255, 255, 255);
+    font-size: large;
+    font-family: 'Trebuchet MS', sans-serif;
+    padding-left: 30px;
+}
+.subtitle {
+    color:  rgb(255, 255, 255);
+    padding-left: 30px;
+    height: 20 px;
+    margin-top: 50px;
+
+}
+.teext {
+    color: #1affba;
+    padding-left: 40px;
+    width: 500px;
+    padding-right: 5px;
+
+}
